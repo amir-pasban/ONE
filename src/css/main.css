@@ -1,0 +1,35 @@
+/* start main css */
+
+/* all colors site */
+:root {
+    /* Main Colors */
+    --color-primary: #17251D;
+    --color-secondary: #E9E2D3;
+    --color-accent: #A88C63;
+    --color-brown: #45382F;
+
+    /* Basic Colors */
+    --color-white: #FFFFFF;
+    --color-black: #171717;
+    --color-gray: #777777;
+
+    /* Background Colors */
+    --bg-main: #FFFFFF;
+    --bg-secondary: #E9E2D3;
+    --bg-dark: #17251D;
+
+    /* Text Colors */
+    --text-primary: #17251D;
+    --text-secondary: #777777;
+
+    /* Border */
+    --border-color: #E5E0D6;
+
+    /* Fonts */
+    --font-persian: 'Vazirmatn', sans-serif;
+    --font-english: 'Cormorant Garamond', serif;
+
+    /* Transitions */
+    --transition: all 0.3s ease;
+}
+
