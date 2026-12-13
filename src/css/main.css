@@ -1,10 +1,18 @@
 /* start main css */
 
+/* setting site */
+
+*,*::after,*::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
 /* all colors site */
 
 :root {
     /* Main Colors */
-    --color-primary: #263B30;
+    --color-primary: #39745B;
     --color-secondary: #E9E2D3;
     --color-accent: #A88C63;
     --color-brown: #45382F;
@@ -17,10 +25,10 @@
     /* Background Colors */
     --bg-main: #FFFFFF;
     --bg-secondary: #E9E2D3;
-    --bg-dark: #263B30;
+    --bg-dark: #39745B;
 
     /* Text Colors */
-    --text-primary: #263B30;
+    --text-primary: #39745B;
     --text-secondary: #777777;
 
     /* Border */
