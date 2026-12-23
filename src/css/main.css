@@ -8,6 +8,10 @@
     box-sizing: border-box;
 }
 
+a{
+    text-decoration: none;
+    list-style-type: none;
+}
 /* all colors site */
 
 :root {

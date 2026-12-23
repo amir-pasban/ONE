@@ -49,7 +49,7 @@
 
     color: var(--color-white);
     transition: var(--transition);
-    padding: 5px 15px;
+    padding: 2px 15px;
 }
 
 
@@ -93,7 +93,21 @@
 .searchbar>input {
     width: 65%;
     height: 40px;
-    background-color: var(--color-secondary);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-gray);
+    color: var(--color-black);
+    transition: var(--transition);
+    border-radius: 20px;
+    padding-right: 45px;
+    outline: none;
+    font-size: small;
+    color: var(--color-gray);
+}
+/* ** */
+.searchbar>input {
+    width: 65%;
+    height: 40px;
+    background-color: var(--color-white);
     border: 1px solid var(--color-gray);
     color: var(--color-black);
     transition: var(--transition);
@@ -104,9 +118,11 @@
     color: var(--color-gray);
 }
 
+
 .searchbar>input::placeholder {
-    color: var(--color-gray);
+    color: var(--color-brown);
     font-size: .9rem;
+    font-family: font-l;
 }
 
 /* Remove search clear button in Chrome, Edge and Safari */
@@ -122,7 +138,7 @@
     top: auto;
     font-size: 1.1rem;
     font-weight: 500;
-    color: var(--color-primary);
+    color: var(--color-brown);
 }
 
 /* header actions */
@@ -146,6 +162,9 @@
 
 .login-button>button {
     width: 100%;
-    height: 20px;
-    background-color: var(--color-primary);
+    height: 40px;
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--color-gray);
+    border-radius: 8px;
+    font-family: font-l;
 }
