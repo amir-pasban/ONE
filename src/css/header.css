@@ -1,9 +1,55 @@
 /* start header css */
+
+/* root */
+:root {
+    /* Main Colors */
+    --color-primary: #39745B;
+    --color-secondary: #E9E2D3;
+    --color-accent: #A88C63;
+    --color-brown: #45382F;
+
+    /* Basic Colors */
+    --color-white: #FFFFFF;
+    --color-black: #171717;
+    --color-gray: #777777;
+
+    /* Background Colors */
+    --bg-main: #FFFFFF;
+    --bg-secondary: #E9E2D3;
+    --bg-dark: #39745B;
+
+    /* Text Colors */
+    --text-primary: #39745B;
+    --text-secondary: #777777;
+
+    /* Border */
+    --border-color: #E5E0D6;
+
+    /* Fonts */
+    --font-main: 'Vazirmatn', sans-serif;
+
+    /* Transitions */
+    --transition: all 0.3s ease;
+}
+
+
+/* header */
 .header {
     width: 100%;
     height: 128px;
-    background-color: #F8F7F3;
-    padding: 10px 15px 0 15px;
+    background: rgba(57, 116, 91 , .99);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border-bottom: 1px solid var(--color-gray);
+    border-radius: 0 0 16px 16px;
+
+    box-shadow: 0 4px 20px rgba(23, 23, 23, 0.08);
+
+    color: var(--color-white);
+    transition: var(--transition);
+    padding: 2px 15px;
 }
 
 
@@ -11,7 +57,7 @@
 .header-top {
     height: 80px;
     width: 100%;
-    background-color: cadetblue;
+    /* background-color: cadetblue; */
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -21,15 +67,16 @@
 .logo-section {
     width: 15%;
     height: 100%;
-    background-color: chocolate;
+    /* background-color: chocolate; */
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
 .logo-section img {
-    width: 200px;
+    width: 220px;
     height: auto;
+    object-fit: contain;
 }
 
 /* search bar */
@@ -40,29 +87,84 @@
     display: flex;
     align-items: center;
     justify-content: right;
-    background-color: rgb(22, 48, 96);
+
 }
 
 .searchbar>input {
-    width: 60%;
+    width: 65%;
     height: 40px;
-    background-color: var(--color-secondary);
-    border: 1px solid var(--border-color);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-gray);
     color: var(--color-black);
+    transition: var(--transition);
     border-radius: 20px;
-    padding-right: 35px;
-}
-.searchbar>input::placeholder{
+    padding-right: 45px;
+    outline: none;
+    font-size: small;
     color: var(--color-gray);
-    font-size: .9rem;
+}
+/* ** */
+.searchbar>input {
+    width: 65%;
+    height: 40px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-gray);
+    color: var(--color-black);
+    transition: var(--transition);
+    border-radius: 20px;
+    padding-right: 45px;
+    outline: none;
+    font-size: small;
+    color: var(--color-gray);
 }
 
-.searchbar>i{
+
+.searchbar>input::placeholder {
+    color: var(--color-brown);
+    font-size: .9rem;
+    font-family: font-l;
+}
+
+/* Remove search clear button in Chrome, Edge and Safari */
+.searchbar input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+
+.searchbar>i {
     position: absolute;
     right: 10px;
     top: auto;
     font-size: 1.1rem;
-    color: var(--color-gray);
+    font-weight: 500;
+    color: var(--color-brown);
 }
 
-/* header ac */
+/* header actions */
+.header-actions {
+    width: 20%;
+    height: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* login button */
+.login-button {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-button>button {
+    width: 100%;
+    height: 40px;
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--color-gray);
+    border-radius: 8px;
+    font-family: font-l;
+}
