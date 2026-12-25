@@ -93,7 +93,7 @@
 .searchbar>input {
     width: 65%;
     height: 40px;
-    background-color: rgb(245, 243, 243);
+    background-color: var(--color-white);
     border: 1px solid var(--color-gray);
     color: var(--color-black);
     transition: var(--transition);
@@ -131,7 +131,40 @@
     font-weight: 500;
     color: var(--color-brown);
 }
+/* searchbar hover */
+.searchbar>input {
+    transition: all 0.35s ease;
+}
 
+/* input hover */
+.searchbar>input:hover {
+    border-color: var(--color-accent);
+    box-shadow: 0 3px 12px rgba(168, 140, 99, 0.12);
+}
+
+/* input focus */
+.searchbar>input:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(168, 140, 99, 0.15);
+    background-color: var(--color-white);
+}
+
+/* search icon */
+.searchbar>label>i {
+    transition: all 0.3s ease;
+}
+
+/* icon hover */
+.searchbar:hover>label>i {
+    color: var(--color-accent);
+    transform: scale(1.15);
+}
+
+/* icon focus */
+.searchbar:focus-within>label>i {
+    color: var(--color-primary);
+    transform: scale(1.1);
+}
 /* header actions */
 .header-actions {
     width: 20%;
@@ -172,15 +205,60 @@
     font-family: font-m;
     font-size: .8rem;
     color: var(--color-white);
+    transition: var(--transition);
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
+    cursor: pointer;
 }
 
 .login-button>button>i {
     font-size: 1rem;
     color: white;
+}
+
+.login-button>button {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.login-button>button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.25),
+        transparent
+    );
+    transform: skewX(-25deg);
+    transition: left 0.6s ease;
+    z-index: -1;
+}
+
+.login-button>button:hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(168, 140, 99, 0.25);
+}
+
+.login-button>button:hover::before {
+    left: 130%;
+}
+
+.login-button>button i {
+    transition: transform 0.3s ease;
+}
+
+.login-button>button:hover i {
+    transform: translateX(-3px);
 }
 
 /* profile section */
@@ -213,6 +291,9 @@
 
 .header-icon i {
     font-size: 1.2rem;
+    font-weight: 200;
+    cursor: pointer;
+    color: var(--color-white);
 }
 
 /* notif icon */
@@ -226,4 +307,32 @@
     width: 50%;
     height: 100%;
     /* background-color: #A88C63; */
+}
+/* header icons */
+.header-icon i {
+    font-size: 1.2rem;
+    font-weight: 200;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* icons hover */
+.header-icon:hover i {
+    color: var(--color-white);
+    transform: translateY(-3px) scale(1.12);
+    filter: drop-shadow(0 3px 5px rgba(168, 140, 99, 0.3));
+}
+
+/* notification hover */
+.notif-icon:hover i {
+    animation: bell-shake 0.5s ease;
+}
+
+/* bell animation */
+@keyframes bell-shake {
+    0%, 100% { transform: rotate(0); }
+    20% { transform: rotate(-12deg); }
+    40% { transform: rotate(12deg); }
+    60% { transform: rotate(-8deg); }
+    80% { transform: rotate(8deg); }
 }
