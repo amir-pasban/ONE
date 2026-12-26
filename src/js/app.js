@@ -1,11 +1,19 @@
-fetch('/src/header/header.html')
-    .then(response => {
-        if (!response.ok) {
-            throw new Error('Header file not found');
-        }
-        return response.text();
-    })
-    .then(data => {
-        document.getElementById('header').innerHTML = data;
-    })
-    .catch(error => console.error(error));
+// Load Components
+function loadComponent(elementId, filePath) {
+    fetch(filePath)
+        .then(response => {
+            if (!response.ok) {
+                throw new Error(`Failed to load: ${filePath}`);
+            }
+            return response.text();
+        })
+        .then(data => {
+            document.getElementById(elementId).innerHTML = data;
+        })
+        .catch(error => console.error(error));
+}
+
+// Call Components
+loadComponent('banner', '/src/components/banner/banner.html');
+loadComponent('header', '/src/components/header/header.html');
+loadComponent('footer', '/src/components/footer/footer.html');
