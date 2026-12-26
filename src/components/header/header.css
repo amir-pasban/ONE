@@ -37,7 +37,7 @@
 .header {
     width: 100vw;
     height: 128px;
-    background-color: var(--bg-dark);
+    background-color: var(--bg-main);
 
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
@@ -215,13 +215,14 @@
 
 .login-button>button>i {
     font-size: 1rem;
-    color: white;
+    color: var(--color-gray);
 }
 
 .login-button>button {
     position: relative;
     overflow: hidden;
     isolation: isolate;
+    color: var(--color-gray);
 }
 
 .login-button>button::before {
@@ -247,6 +248,7 @@
     border-color: var(--color-accent);
     transform: translateY(-3px);
     box-shadow: 0 7px 20px rgba(168, 140, 99, 0.25);
+    color: var(--color-white);
 }
 
 .login-button>button:hover::before {
@@ -259,6 +261,7 @@
 
 .login-button>button:hover i {
     transform: translateX(-3px);
+    color: var(--color-white);
 }
 
 /* profile section */
@@ -314,11 +317,12 @@
     font-weight: 200;
     cursor: pointer;
     transition: all 0.3s ease;
+    color: var(--color-gray);
 }
 
 /* icons hover */
 .header-icon:hover i {
-    color: var(--color-white);
+    color: var(--color-accent);
     transform: translateY(-3px) scale(1.12);
     filter: drop-shadow(0 3px 5px rgba(168, 140, 99, 0.3));
 }

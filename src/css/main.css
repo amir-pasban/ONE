@@ -18,7 +18,7 @@ a{
     /* Main Colors */
     --color-primary: #39745B;
     --color-secondary: #E9E2D3;
-    --color-accent: #A88C63;
+    --color-accent: #deba84;
     --color-brown: #45382F;
 
     /* Basic Colors */
@@ -28,8 +28,8 @@ a{
 
     /* Background Colors */
     --bg-main: #FFFFFF;
-    --bg-secondary: #E9E2D3;
-    --bg-dark: #39745B;
+    --bg-secondary: #F1F2F4;
+    --bg-dark: #113426;
 
     /* Text Colors */
     --text-primary: #39745B;
@@ -46,6 +46,7 @@ a{
 }
 
 
-
-/*  */
-
+/* body */
+body{
+    background-color: var(--bg-secondary);
+}
