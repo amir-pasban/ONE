@@ -1,4 +1,4 @@
-fetch('/src/components/header.html')
+fetch('/src/header/header.html')
     .then(response => {
         if (!response.ok) {
             throw new Error('Header file not found');
