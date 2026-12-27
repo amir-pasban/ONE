@@ -1,337 +1,505 @@
-/* start header css */
+/* =================================
+   ONE CLOTHING - HEADER
+================================= */
 
-/* root */
-:root {
-    /* Main Colors */
-    --color-primary: #39745B;
-    --color-secondary: #E9E2D3;
-    --color-accent: #deba84;
-    --color-brown: #45382F;
-
-    /* Basic Colors */
-    --color-white: #FFFFFF;
-    --color-black: #171717;
-    --color-gray: #777777;
-
-    /* Background Colors */
-    --bg-main: #FFFFFF;
-    --bg-secondary: #F1F2F4;
-    --bg-dark: #113426;
-
-    /* Text Colors */
-    --text-primary: #39745B;
-    --text-secondary: #777777;
-
-    /* Border */
-    --border-color: #E5E0D6;
-
-    /* Fonts */
-    --font-main: 'Vazirmatn', sans-serif;
-
-    /* Transitions */
-    --transition: all 0.3s ease;
-}
-
-
-/* header */
+/* Header */
 .header {
-    width: 100vw;
+    width: 100%;
     height: 108px;
-    background-color: var(--bg-main);
+    box-sizing: border-box;
+    padding: 0 15px;
 
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    background-color: var(--bg-main);
+    color: var(--text-secondary);
 
     border-bottom: 1px solid var(--border-color);
-    border-radius: 0 0 2px 2px;
+    box-shadow: 0 4px 20px rgba(23, 23, 23, 0.06);
 
-    box-shadow: 0 4px 20px rgba(23, 23, 23, 0.08);
-
-    color: var(--color-white);
     transition: var(--transition);
-    padding: 0px 15px;
+}
+
+.header * {
+    box-sizing: border-box;
 }
 
 
-/* --------------header top---------------- */
+/* =================================
+   HEADER TOP
+================================= */
+
 .header-top {
-    height: 80px;
     width: 100%;
-    /* background-color: cadetblue; */
+    height: 68px;
+
     display: flex;
-    align-items: start;
+    align-items: center;
     justify-content: space-between;
 }
 
-/* logo */
+
+/* Logo */
 .logo-section {
     width: 15%;
     height: 100%;
-    /* background-color: chocolate; */
+
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: right;
 }
 
 .logo-section img {
-    width: 220px;
+    width: 160px;
     height: auto;
     object-fit: contain;
 }
 
-/* search bar */
+
+/* =================================
+   SEARCH BAR
+================================= */
+
 .searchbar {
     width: 60%;
     height: 100%;
+
     position: relative;
+
     display: flex;
     align-items: center;
     justify-content: right;
-
 }
 
-.searchbar>input {
+.searchbar > input {
     width: 65%;
     height: 40px;
-    background-color: var(--color-white);
-    border: 1px solid var(--color-gray);
-    color: var(--color-black);
-    transition: var(--transition);
+
+    padding-right: 60px;
+
+    background-color: var(--bg-secondary);
+    border: 1px solid transparent;
     border-radius: 20px;
-    padding-right: 45px;
-    outline: none;
+
+    color: var(--color-black);
     font-size: small;
-    color: var(--color-gray);
-    cursor: pointer;
+    font-family: var(--font-main);
+
+    outline: none;
+    cursor: text;
+
+    transition: var(--transition);
 }
 
-
-.searchbar>input::placeholder {
-    color: var(--color-brown);
-    font-size: .9rem;
-    font-family: font-l;
+.searchbar > input::placeholder {
+    color: #8A8A8A;
+    font-family: font-b;
+    font-size: .8rem;
 }
 
-/* Remove search clear button in Chrome, Edge and Safari */
+/* Remove search clear button */
 .searchbar input::-webkit-search-cancel-button {
     -webkit-appearance: none;
     appearance: none;
     display: none;
 }
 
-.searchbar>label {
+
+/* Search Icon */
+.searchbar > label {
     position: absolute;
     right: 20px;
-    top: auto;
+
+    display: flex;
+    align-items: center;
+
     cursor: pointer;
 }
 
-.searchbar>label>i {
+.searchbar > label > i {
+    color: var(--color-gray);
     font-size: 1.1rem;
-    font-weight: 500;
-    color: var(--color-brown);
-}
-/* searchbar hover */
-.searchbar>input {
-    transition: all 0.35s ease;
+
+    transition: var(--transition);
 }
 
-/* input hover */
-.searchbar>input:hover {
+
+/* Search Hover */
+.searchbar > input:hover {
     border-color: var(--color-accent);
-    box-shadow: 0 3px 12px rgba(168, 140, 99, 0.12);
+    box-shadow: 0 3px 12px rgba(222, 186, 132, 0.12);
 }
 
-/* input focus */
-.searchbar>input:focus {
-    border-color: var(--color-accent);
-    box-shadow: 0 0 0 3px rgba(168, 140, 99, 0.15);
-    background-color: var(--color-white);
+.searchbar:hover > label > i {
+    color: var(--color-primary);
 }
 
-/* search icon */
-.searchbar>label>i {
-    transition: all 0.3s ease;
+
+/* Search Focus */
+.searchbar > input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(57, 116, 91, 0.12);
 }
 
-/* icon hover */
-.searchbar:hover>label>i {
-    color: var(--color-accent);
-    transform: scale(1.15);
-}
-
-/* icon focus */
-.searchbar:focus-within>label>i {
+.searchbar:focus-within > label > i {
     color: var(--color-primary);
     transform: scale(1.1);
 }
-/* header actions */
+
+
+/* =================================
+   HEADER ACTIONS
+================================= */
+
 .header-actions {
     width: 20%;
     height: 100%;
-    /* background-color: aqua; */
+
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-/* header account */
+
+/* Header Account */
 .header-account {
     width: 60%;
     height: 100%;
+
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-/* login button */
+
+/* =================================
+   LOGIN BUTTON
+================================= */
+
 .login-button {
     width: 100%;
     height: 100%;
+    padding-left: 8px;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    /* background-color: #777777; */
-    padding-left: 8px;
 }
 
-.login-button>button {
+.login-button > button {
     width: 90%;
     height: 40px;
-    /* background-color: var(--color-accent); */
-    background-color: transparent;
-    border: 2px solid var(--color-accent);
-    border-radius: 8px;
-    font-family: font-m;
-    font-size: .8rem;
-    color: var(--color-white);
-    transition: var(--transition);
+
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
+
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    border-radius: 8px;
+
+    color: var(--color-white);
+    font-family: font-m;
+    font-size: .8rem;
+
     cursor: pointer;
+
+    transition: var(--transition);
 }
 
-.login-button>button>i {
-    font-size: 1rem;
-    color: var(--color-gray);
-}
-
-.login-button>button {
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-    color: var(--color-gray);
-}
-
-.login-button>button::before {
+/* Button Shine Effect */
+.login-button > button::before {
     content: "";
     position: absolute;
+
     top: 0;
     left: -100%;
+
     width: 60%;
     height: 100%;
+
     background: linear-gradient(
         120deg,
         transparent,
         rgba(255, 255, 255, 0.25),
         transparent
     );
+
     transform: skewX(-25deg);
     transition: left 0.6s ease;
     z-index: -1;
 }
 
-.login-button>button:hover {
-    background-color: var(--color-accent);
-    border-color: var(--color-accent);
-    transform: translateY(-3px);
-    box-shadow: 0 7px 20px rgba(168, 140, 99, 0.25);
-    color: var(--color-white);
+.login-button > button:hover {
+    background-color: var(--bg-dark);
+    border-color: var(--bg-dark);
+
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(57, 116, 91, 0.2);
 }
 
-.login-button>button:hover::before {
+.login-button > button:hover::before {
     left: 130%;
 }
 
-.login-button>button i {
-    transition: transform 0.3s ease;
-}
-
-.login-button>button:hover i {
-    transform: translateX(-3px);
+.login-button > button > i {
     color: var(--color-white);
+    font-size: 1rem;
+
+    transition: var(--transition);
 }
 
-/* profile section */
+.login-button > button:hover > i {
+    transform: translateX(-3px);
+}
+
+
+/* =================================
+   PROFILE SECTION
+================================= */
+
 .profile-section {
     width: 100%;
     height: 100%;
+
     display: none;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
 }
 
-/* -------------- */
 
-/* header tools */
+/* =================================
+   HEADER TOOLS
+================================= */
+
 .header-tools {
     width: 40%;
     height: 26px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-right: 1px solid rgb(195, 195, 195);
-    padding-right: 6px;
+
+    border-right: 1px solid var(--border-color);
+    padding-right: 8px;
 }
 
-/* header icon */
+
+/* Header Icons */
 .header-icon {
+    width: max-content;
+    height: 100%;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    width: max-content;
-    height: 100%;
 }
 
 .header-icon i {
-    font-size: 1.2rem;
-    font-weight: 200;
-    cursor: pointer;
-    color: var(--color-white);
-}
-
-/* header icons */
-.header-icon i {
-    font-size: 1.2rem;
-    font-weight: 200;
-    cursor: pointer;
-    transition: all 0.3s ease;
     color: var(--color-gray);
+    font-size: 1.2rem;
+    font-weight: 300;
+
+    cursor: pointer;
+
+    transition: var(--transition);
 }
 
-/* icons hover */
+
+/* Icon Hover */
 .header-icon:hover i {
-    color: var(--color-accent);
+    color: var(--color-primary);
+
     transform: translateY(-3px) scale(1.12);
-    filter: drop-shadow(0 3px 5px rgba(168, 140, 99, 0.3));
+
+    filter: drop-shadow(
+        0 3px 5px rgba(57, 116, 91, 0.2)
+    );
 }
 
-/* notification hover */
+
+/* Notification Animation */
 .notif-icon:hover i {
     animation: bell-shake 0.5s ease;
 }
 
-/* bell animation */
 @keyframes bell-shake {
-    0%, 100% { transform: rotate(0); }
-    20% { transform: rotate(-12deg); }
-    40% { transform: rotate(12deg); }
-    60% { transform: rotate(-8deg); }
-    80% { transform: rotate(8deg); }
+    0%, 100% {
+        transform: rotate(0);
+    }
+
+    20% {
+        transform: rotate(-12deg);
+    }
+
+    40% {
+        transform: rotate(12deg);
+    }
+
+    60% {
+        transform: rotate(-8deg);
+    }
+
+    80% {
+        transform: rotate(8deg);
+    }
 }
 
 
+/* =================================
+   HEADER BOTTOM
+================================= */
 
-/* -------------------header bottom------------------ */
+.header-bottom {
+    width: 100%;
+    height: 40px;
+}
+
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+
+/* Navigation List */
+.nav-list {
+    width: 50%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Navigation Item */
+.nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Navigation Links */
+.nav-item a {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 8px 5px;
+
+    color: var(--text-secondary);
+    font-family: font-l;
+    font-size: .8rem;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: var(--transition);
+}
+
+
+/* Navigation Icons */
+.nav-item a i:first-child {
+    color: var(--color-gray);
+    font-size: 1.1rem;
+
+    transition: var(--transition);
+}
+
+.nav-item a i:last-child {
+    color: var(--color-gray);
+    font-size: .8rem;
+
+    transition: var(--transition);
+}
+
+
+/* Navigation Hover */
+.nav-item a:hover {
+    color: var(--color-primary);
+}
+
+.nav-item a:hover i {
+    color: var(--color-primary);
+}
+
+
+/* Bronze Underline */
+.nav-item a::after {
+    content: "";
+
+    position: absolute;
+    bottom: 2px;
+    right: 5px;
+
+    width: 90%;
+    height: 2px;
+
+    background-color: var(--color-accent);
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    transition: transform 0.6s ease;
+}
+
+.nav-item a:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* Home Item */
+.nav-item:first-child {
+    height: 18px;
+
+    border-left: 1px solid var(--border-color);
+    padding-left: 10px;
+}
+
+.nav-item:first-child a {
+    color: var(--color-primary);
+    font-family: font-m;
+    font-size: .9rem;
+}
+
+.nav-item:first-child a i {
+    color: var(--color-primary);
+}
+
+
+/* Keyboard Accessibility */
+.nav-item a:focus-visible,
+.login-button > button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .header *,
+    .header *::before,
+    .header *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
