@@ -16,4 +16,4 @@ function loadComponent(elementId, filePath) {
 // Call Components
 loadComponent('banner', './src/components/banner/banner.html');
 loadComponent('header', './src/components/header/header.html');
-loadComponent('footer', './src/components/footer/footer.html');
+// loadComponent('footer', './src/components/footer/footer.html');
