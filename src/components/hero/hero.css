@@ -1,23 +1,28 @@
 /* hero style*/
 .hero {
     width: 100%;
+    height: calc(100vh - 128px);
     overflow: hidden;
+    margin-top: 20px;
 }
 
 .hero-slider {
     width: 100%;
+    height: 100%;
     position: relative;
 }
 
 /* Viewport */
 .hero-viewport {
     width: 100%;
+    height: 100%;
     overflow: hidden;
 }
 
 /* Track */
 .hero-track {
     width: 100%;
+    height: 100%;
     display: flex;
     direction: ltr;
     transition: transform 0.7s ease-in-out;
@@ -26,7 +31,7 @@
 /* Slides */
 .hero-slide {
     flex: 0 0 100%;
-    width: 100%;
+    height: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
 }
@@ -34,9 +39,7 @@
 .hero-slide img {
     width: 100%;
     height: 100%;
-    display: block;
-    object-fit: cover;
-    object-position: center;
+    border-radius: 30px;
 }
 
 
